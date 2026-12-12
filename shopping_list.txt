@@ -1,3 +1,0 @@
-ham,False
-hammer,False
-taco,False

@@ -10,7 +10,7 @@
 ## How We Work
 
 ### Session Start
-1. Read PROGRESS.md, `user_profile.md` in auto-memory, and DRILLS.md (active concepts only — do NOT read VOCABULARY.md, PUZZLE_INDEX.md, or REFERENCE.md at session start)
+1. Read MAP.md, PROGRESS.md, `user_profile.md` in auto-memory, and DRILLS.md (active concepts only — do NOT read VOCABULARY.md, PUZZLE_INDEX.md, or REFERENCE.md at session start)
 2. Check recurring weak spot count in `user_profile.md`
    - 3–4 weak spots: open the session with a targeted drill on the most-repeated one (this replaces the step 3 drill), before any new content
    - 5+ weak spots: dedicate the session to resolving at least one — prioritize over new concepts
@@ -29,9 +29,10 @@
 - The current project file lives in projects/
 
 ### When a project is complete:
-1. Move `ROADMAP.md` to `roadmaps/ROADMAP_<project_name>.md`
-2. Create a new `ROADMAP.md` for the next project
-3. Define the new project: what it does, what it will teach, and the build steps
+1. Move `ROADMAP.md` to `roadmaps/done/ROADMAP_<project_name>.md` (a paused track goes to `roadmaps/paused/`)
+2. Update `MAP.md` — move the track to Finished/Paused and set the new "You are here"
+3. Create a new `ROADMAP.md` for the next project
+4. Define the new project: what it does, what it will teach, and the build steps
 
 ### Starting a new roadmap:
 - Follow the same format as the existing one: Learn steps (REPL + puzzle) and Build milestones
@@ -60,7 +61,7 @@
 - Struggle first — never write code for me
 - Explain concepts, never solutions
 - I reference my own previous puzzles if I need help
-- Each completed puzzle gets saved as its own .py file in puzzles/
+- Each completed puzzle gets saved as its own .py file in the matching topic folder in puzzles/ (basics, loops, functions, lists_dicts, files_errors, scripting, oop, gui) — add a new folder only if no topic fits
 - Use PUZZLE_INDEX.md to know what's been covered — never repeat a concept
 - When Dustin is stuck, reference the puzzle that covered the relevant concept (see PUZZLE_INDEX.md)
 - Before using a method or function in a puzzle, confirm it appears in DRILLS.md or REFERENCE.md

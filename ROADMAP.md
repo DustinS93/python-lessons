@@ -74,7 +74,7 @@ mostly doesn't — so that's Phase 1.
 ## PHASE 2 — Put a different interface on it
 *Nothing in Phase 1's logic changes. If it does, Phase 1 wasn't finished.*
 
-- [ ] Re-warm CustomTkinter — `puzzles/my_first_window.py`, `layout_practice.py`,
+- [ ] Re-warm CustomTkinter — `puzzles/gui/` — `my_first_window.py`, `layout_practice.py`,
       `click_counter.py`, `greeter_gui.py` already exist; reread before starting
 - [ ] Learn — reading a value out of an entry widget vs the widget itself
       (known weak spot from S26)
@@ -99,8 +99,8 @@ mostly doesn't — so that's Phase 1.
 ---
 
 ## Parked (set aside on purpose)
-- Scripting / vault tools — `roadmaps/ROADMAP_scripting_PAUSED.md` (resume at Step 4)
-- OOP / writing your own classes — `roadmaps/ROADMAP_oop_PAUSED.md`
+- Scripting / vault tools — `roadmaps/paused/ROADMAP_scripting.md` (resume at Step 4)
+- OOP / writing your own classes — `roadmaps/paused/ROADMAP_oop.md`
   - Worth revisiting *after* Phase 1: a class is one answer to "where does this data live"
-- Flask web walkthrough — `roadmaps/ROADMAP_flask_walkthrough.md`
+- Flask web walkthrough — `roadmaps/done/ROADMAP_flask_walkthrough.md`
   - The alternative Phase 2 interface, if the GUI stops being fun
